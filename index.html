@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Céfiro Manso | Altruismo y conductas prosociales</title>
+<meta name="description" content="Altruismo y conductas prosociales desde la psicología social. Trabajo del grupo Céfiro Manso.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🍃</text></svg>">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500&family=Josefin+Sans:wght@300;400;600&family=Nunito+Sans:wght@400;600;700&display=swap">
+<style>
+:root{--ink:#17405E;--soft:#44677F;--sky:#A6D8F2;--deep:#5BB5E3;--ice:#EAF6FD;--yel:#F7E27A;--yel2:#FFF6C9;--line:#BFE0F0;
+--sage:#8FD0EE;--lav:#D6EEFA;--rose:#F7E27A;--sun:#FFF1A6;color-scheme:light}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--ink);font:400 1.06rem/1.75 "Nunito Sans",system-ui,sans-serif;overflow-x:hidden}
+h1,h2,h3{font-family:"Josefin Sans","Trebuchet MS",sans-serif;margin:0}
+h2{font-size:clamp(2.2rem,5.2vw,3.4rem);line-height:1.08;font-weight:300;margin-bottom:10px}
+h3{font-size:1.4rem;font-weight:600;line-height:1.2;margin-bottom:8px}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--deep);outline-offset:3px}
+.wrap{max-width:1000px;margin:0 auto;padding:0 24px;position:relative}
+.prose{max-width:62ch}
+.hand{font:500 1.6rem/1.1 "Caveat",cursive;color:#2C84BB;display:block;transform:rotate(-2deg);margin:0 0 30px}
+/* portada */
+.hero{position:relative;overflow:hidden;background:var(--sky);min-height:100vh;min-height:100svh;display:flex;flex-direction:column}
+.art{position:absolute;inset:0;width:100%;height:100%}
+.hero .wrap{z-index:2;width:100%}
+nav{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 26px;padding:22px 0;font-size:.95rem}
+nav .brand{font:500 2.1rem/1 "Caveat",cursive}
+nav div{display:flex;flex-wrap:wrap;gap:4px 22px}
+nav a{text-decoration:none;color:var(--ink);opacity:.8}nav a:hover{opacity:1;text-decoration:underline;text-decoration-color:var(--yel);text-decoration-thickness:3px;text-underline-offset:5px}
+.hb{flex:1;display:flex;align-items:center;padding-bottom:150px}
+.hero h1{font-weight:300;font-size:clamp(3rem,9.4vw,6.8rem);line-height:.98;max-width:11ch;letter-spacing:-.015em}
+.hero p{font-size:1.14rem;max-width:42ch;margin:28px 0 0}
+.hero .hand{margin:30px 0 0}
+.base{position:absolute;left:0;bottom:-1px;width:100%;height:70px;z-index:1}
+.gust{fill:none;stroke:#fff;stroke-width:7;stroke-linecap:round;stroke-dasharray:560 900;animation:drift 13s linear infinite}
+.gust.y{stroke:#FFE98A;stroke-width:5}
+@keyframes drift{from{stroke-dashoffset:1460}to{stroke-dashoffset:0}}
+.cloud{animation:sway 16s ease-in-out infinite alternate}
+.cloud.b{animation-duration:21s;animation-delay:-6s}
+@keyframes sway{from{transform:translateX(-30px)}to{transform:translateX(44px)}}
+.pt{transform-box:fill-box;transform-origin:center;opacity:0;animation:pet 15s linear infinite}
+@keyframes pet{0%{transform:translate(0,0) rotate(0);opacity:0}8%{opacity:1}35%{transform:translate(400px,-80px) rotate(140deg)}65%{transform:translate(780px,20px) rotate(260deg)}100%{transform:translate(1180px,-60px) rotate(380deg);opacity:0}}
+/* secciones como hojas apiladas */
+section{position:relative;padding:116px 0 70px;margin-top:-56px;border-radius:56px 56px 0 0;background:#fff}
+#definiciones{margin-top:0;border-radius:0;padding-top:70px}
+#teorias,#fomentar{background:var(--ice)}#espectador,#quiz{background:var(--yel2)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:48px;margin:36px 0}
+.two>div+div{border-left:2px solid var(--line);padding-left:48px}
+.two h3{font-size:2rem;font-weight:400}
+.quote{font:500 clamp(2.1rem,5vw,3.1rem)/1.3 "Caveat",cursive;max-width:22ch;margin:50px 0 0}
+.quote span{background:linear-gradient(transparent 58%,var(--yel) 58%);-webkit-box-decoration-break:clone;box-decoration-break:clone;padding:0 6px}
+.theories{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:38px 56px;margin-top:30px}
+.t{display:grid;grid-template-columns:66px 1fr;gap:18px;align-items:start}
+.t p{margin:0}
+.t small{display:block;margin-top:8px;color:var(--soft);font-size:.9rem}
+.ic{width:66px;height:66px;padding:14px;border-radius:50%;background:var(--k);border:2px solid var(--ink);stroke:var(--ink);fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.panel{background:#fff;border:2px solid var(--ink);border-radius:22px;padding:28px;box-shadow:8px 8px 0 var(--yel);margin-top:26px}
+#espectador .panel,#quiz .panel{box-shadow:8px 8px 0 var(--sage)}
+.tabs{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:22px}
+.tabs button{font:600 .98rem "Nunito Sans",sans-serif;padding:10px 18px;border-radius:999px;border:2px solid var(--ink);background:#fff;color:var(--ink);cursor:pointer}
+.tabs button[aria-pressed="true"]{background:var(--ink);color:#fff}
+.row{display:grid;grid-template-columns:minmax(120px,200px) 1fr;gap:14px;align-items:center;margin:12px 0;font-size:.98rem}
+.track{height:36px;border-radius:999px;background:#fff;border:2px solid var(--ink);overflow:hidden}
+.fill{height:100%;padding-left:14px;font:700 .95rem/32px "Nunito Sans",sans-serif;color:var(--ink);white-space:nowrap;transition:width .8s ease}
+.row:nth-child(1) .fill{background:var(--deep)}.row:nth-child(2) .fill{background:var(--sage)}.row:nth-child(3) .fill{background:var(--yel)}
+.note{color:var(--soft);font-size:.95rem;margin:14px 0 0}
+#n{width:100%;max-width:420px;accent-color:var(--deep);display:block;margin-top:10px}
+.crowd{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0;min-height:56px}
+.crowd svg{width:36px;height:60px;fill:var(--sage);stroke:var(--ink);stroke-width:1.5}.crowd svg.me{fill:var(--yel)}
+.steps{list-style:none;counter-reset:s;padding:0;margin:30px 0}
+.steps li{counter-increment:s;position:relative;display:grid;grid-template-columns:48px 1fr;gap:18px;padding-bottom:22px}
+.steps li::before{content:counter(s);width:46px;height:46px;border-radius:50%;background:var(--yel);border:2px solid var(--ink);font:600 1.2rem/42px "Josefin Sans",sans-serif;text-align:center;position:relative;z-index:1}
+.steps li:nth-child(even)::before{background:var(--sage)}
+.steps li::after{content:"";position:absolute;left:22px;top:46px;bottom:0;border-left:2px dashed var(--ink);opacity:.4}
+.steps li:last-child::after{display:none}
+aside{max-width:62ch;margin-top:40px;padding:4px 0 4px 24px;border-left:6px solid var(--deep)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:36px;margin-top:26px}
+.cols ul{list-style:none;padding:0;margin:12px 0 0}
+.cols li{padding-left:24px;position:relative;margin-bottom:8px}
+.cols li::before{content:"";position:absolute;left:0;top:.62em;width:12px;height:12px;border-radius:50%;background:var(--k);border:2px solid var(--ink)}
+.list{max-width:720px;margin-top:26px}
+.list p{margin:0;padding:20px 0 20px 44px;border-top:2px solid var(--line);position:relative}
+.list p:last-child{border-bottom:2px solid var(--line)}
+.list p::before{content:"";position:absolute;left:0;top:30px;width:18px;height:18px;border-radius:50%;background:var(--k);border:2px solid var(--ink)}
+.orgs{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:26px;margin-top:10px}
+.org{background:#fff;border:2px solid var(--ink);border-radius:20px;padding:22px 22px 24px;box-shadow:6px 6px 0 var(--k);display:flex;flex-direction:column;align-items:flex-start}
+.org h3{font-size:1.3rem}
+.org p{margin:0 0 14px}
+.go{margin-top:auto;display:inline-block;padding:8px 18px;border:2px solid var(--ink);border-radius:999px;background:var(--k);color:var(--ink);font-weight:700;font-size:.95rem;text-decoration:none}
+.go:hover{background:var(--ink);color:#fff}
+.grp{margin:46px 0 22px;font-size:1.9rem;font-weight:300}
+.zero{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px;margin-top:10px}
+.zero div{border-top:4px solid var(--k);padding-top:12px}
+.opts{display:grid;gap:10px;margin:18px 0}
+.opts button,#qnext{font:600 1rem "Nunito Sans",sans-serif;text-align:left;padding:14px 18px;border-radius:16px;border:2px solid var(--ink);background:#fff;color:var(--ink);cursor:pointer}
+.opts button.ok{background:var(--sage)}.opts button.no{background:var(--yel)}
+#qnext{background:var(--ink);color:#fff;text-align:center}
+.refs{list-style:none;padding:0;font-size:.95rem}
+.refs li{padding-left:2em;text-indent:-2em;margin-bottom:12px}
+footer{position:relative;background:var(--sky);margin-top:-56px;border-radius:56px 56px 0 0;padding:110px 0 56px}
+footer .serif{font:500 clamp(3.4rem,10vw,6rem)/1 "Caveat",cursive}
+footer p{max-width:56ch;margin:14px 0 0}
+@media (max-width:720px){.art{left:auto;right:-55%;width:170%}.two{grid-template-columns:1fr;gap:34px}.two>div+div{border-left:0;padding-left:0;border-top:2px solid var(--line);padding-top:30px}.row{grid-template-columns:1fr;gap:4px}section{border-radius:36px 36px 0 0}footer{border-radius:36px 36px 0 0}.hb{padding-bottom:110px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.gust,.cloud,.pt{animation:none}.pt{opacity:.9}.gust{stroke-dasharray:none}.fill{transition:none}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <svg class="art" viewBox="0 0 1440 800" preserveAspectRatio="xMaxYMax slice" aria-hidden="true">
+    <defs><symbol id="cl" viewBox="0 0 160 90"><g fill="#fff"><circle cx="40" cy="60" r="22"/><circle cx="78" cy="44" r="30"/><circle cx="118" cy="58" r="24"/><circle cx="146" cy="68" r="12"/><rect x="38" y="58" width="108" height="24" rx="12"/></g></symbol></defs>
+    <circle cx="1130" cy="200" r="200" fill="#fff" opacity=".3"/><circle cx="1130" cy="200" r="132" fill="#FFE98A"/>
+    <use class="cloud" href="#cl" x="860" y="90" width="250" height="140"/>
+    <use class="cloud b" href="#cl" x="1230" y="360" width="190" height="107"/>
+    <use class="cloud b" href="#cl" x="30" y="560" width="230" height="130" opacity=".9"/>
+    <path class="gust" d="M560 470C700 470 760 410 860 430S1010 500 1040 450C1062 412 1020 392 1000 420C984 444 1012 462 1036 448"/>
+    <path class="gust" style="animation-delay:-5s" d="M900 650C1020 650 1090 600 1190 620S1340 680 1366 630C1386 594 1344 576 1326 604C1312 626 1338 642 1360 628"/>
+    <path class="gust" style="animation-delay:-9s" d="M200 700C320 700 400 650 500 670S660 730 690 684C710 650 670 632 652 658C640 680 666 694 688 682"/>
+    <path class="gust y" style="animation-delay:-3s" d="M600 330C720 330 790 290 870 305S980 350 1002 318"/>
+    <ellipse class="pt" cx="30" cy="520" rx="9" ry="4.5" fill="#FFE98A" style="animation-delay:0s;animation-duration:14s"/><ellipse class="pt" cx="80" cy="600" rx="9" ry="4.5" fill="#fff" style="animation-delay:-3s;animation-duration:15s"/><ellipse class="pt" cx="20" cy="430" rx="9" ry="4.5" fill="#fff" style="animation-delay:-6s;animation-duration:16s"/><ellipse class="pt" cx="140" cy="560" rx="9" ry="4.5" fill="#FFE98A" style="animation-delay:-9s;animation-duration:17s"/><ellipse class="pt" cx="60" cy="680" rx="9" ry="4.5" fill="#FFE98A" style="animation-delay:-12s;animation-duration:18s"/><ellipse class="pt" cx="200" cy="640" rx="9" ry="4.5" fill="#fff" style="animation-delay:-4.5s;animation-duration:19s"/><ellipse class="pt" cx="10" cy="350" rx="9" ry="4.5" fill="#FFE98A" style="animation-delay:-1.5s;animation-duration:20s"/>
+  </svg>
+  <div class="wrap">
+    <nav aria-label="Secciones">
+      <span class="brand">Céfiro Manso</span>
+      <div><a href="#definiciones">Definiciones</a><a href="#teorias">Teorías</a><a href="#estudios">Estudios</a><a href="#espectador">Efecto espectador</a><a href="#factores">Factores</a><a href="#fomentar">Fomentar</a><a href="#ayudar">Ayudar</a><a href="#quiz">Quiz</a><a href="#referencias">Referencias</a></div>
+    </nav>
+  </div>
+  <div class="wrap hb">
+    <div>
+      <h1>altruismo y conductas prosociales</h1>
+      <p>Psicología social: por qué, cuándo y a quién ayudamos. Céfiro era, en la mitología griega, el viento suave del oeste que traía la primavera; manso, como la ayuda que llega sin hacer ruido.</p>
+      <span class="hand">baja, que hay brisa ↓</span>
+    </div>
+  </div>
+  <svg class="base" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40C200 0 380 80 640 44S1100 0 1440 38V80H0Z" fill="#fff"/></svg>
+</header>
+
+<main>
+<section id="definiciones"><div class="wrap">
+  <h2>Dos ideas cercanas</h2>
+  <span class="hand">spoiler: no son lo mismo</span>
+  <p class="prose">La diferencia está en lo que busca quien ayuda.</p>
+  <div class="two">
+    <div><h3>Conducta prosocial</h3><p>Cualquier acción que beneficia a otra persona o a un grupo: donar, cooperar, consolar, compartir. No importa el motivo; puede haber una ganancia propia.</p></div>
+    <div><h3>Altruismo</h3><p>Una forma de conducta prosocial cuyo objetivo es mejorar el bienestar de otro, sin esperar recompensa y, a veces, asumiendo un costo personal.</p></div>
+  </div>
+  <p class="quote"><span>¿Existe el altruismo puro o siempre ayudamos por algún beneficio propio?</span></p>
+</div></section>
+
+<section id="teorias"><div class="wrap">
+  <h2>Seis maneras de explicar la ayuda</h2>
+  <span class="hand">ninguna gana sola</span>
+  <p class="prose">No se excluyen: cada una describe parte del fenómeno y pesa más en unas situaciones que en otras.</p>
+  <div class="theories">
+    <article class="t" style="--k:var(--sage)"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="10" r="5"/><circle cx="10" cy="36" r="5"/><circle cx="38" cy="36" r="5"/><path d="M21 15 12 31M27 15l9 16M15 36h18"/></svg><div><h3>Selección de parentesco</h3><p>Ayudamos más a quienes comparten nuestros genes, porque eso favorece que se transmitan.</p><small>Hamilton (1964)</small></div></article>
+    <article class="t" style="--k:var(--lav)"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><path d="M8 20a16 12 0 0 1 28-6M36 8v7h-7"/><path d="M40 28a16 12 0 0 1-28 6M12 40v-7h7"/></svg><div><h3>Reciprocidad</h3><p>Ayudar aumenta la probabilidad de recibir ayuda después, y la norma de reciprocidad nos hace sentir que debemos devolver favores.</p><small>Trivers (1971); Gouldner (1960)</small></div></article>
+    <article class="t" style="--k:var(--sun)"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 8v32M12 40h24M8 16h32"/><path d="M8 16 3 28h10zM40 16l-5 12h10z"/></svg><div><h3>Intercambio social</h3><p>Ayudamos cuando los beneficios (aprobación, sentirse bien) superan los costos (tiempo, esfuerzo, riesgo).</p><small>Teoría del intercambio social</small></div></article>
+    <article class="t" style="--k:var(--rose)"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="17"/><path d="M17 31c4-5 10-5 14 0M17 19v2M31 19v2"/></svg><div><h3>Alivio del estado negativo</h3><p>Ver sufrir a alguien nos incomoda y ayudamos en parte para reducir ese malestar propio.</p><small>Cialdini et al. (1987)</small></div></article>
+    <article class="t" style="--k:var(--sage)"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 40C8 28 8 14 18 12c4-1 6 2 6 4 0-2 2-5 6-4 10 2 10 16-6 28z"/></svg><div><h3>Empatía-altruismo</h3><p>Con empatía, ayudamos con la meta de mejorar la situación del otro. Para Batson, esto es altruismo genuino.</p><small>Batson (2011)</small></div></article>
+    <article class="t" style="--k:var(--lav)"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><rect x="10" y="6" width="28" height="36" rx="3"/><path d="M16 16h16M16 24h16M16 32h10"/></svg><div><h3>Normas sociales</h3><p>La norma de responsabilidad social indica que debemos ayudar a quien depende de nosotros, aunque no nos devuelva el favor.</p><small>Berkowitz y Daniels (1963)</small></div></article>
+  </div>
+</div></section>
+
+<section id="estudios"><div class="wrap">
+  <h2>Dos estudios que cambiaron la pregunta</h2>
+  <span class="hand">toca los botones</span>
+  <p class="prose">Mostraron que la situación influye en la ayuda más de lo que solemos creer. Elige uno para ver sus resultados.</p>
+  <div class="panel">
+    <div class="tabs" role="group" aria-label="Elegir estudio">
+      <button type="button" data-k="a" aria-pressed="true">Convulsiones simuladas (1968)</button>
+      <button type="button" data-k="b" aria-pressed="false">El buen samaritano (1973)</button>
+    </div>
+    <h3 id="dt"></h3>
+    <p id="dd" class="prose" style="margin-top:0"></p>
+    <div id="bars"></div>
+    <p class="note" id="dn"></p>
+  </div>
+</div></section>
+
+<section id="espectador"><div class="wrap">
+  <h2>Cuando hay mucha gente, ayuda menos gente</h2>
+  <span class="hand">mueve la barrita</span>
+  <p class="prose">Es el efecto espectador. Latané y Darley (1970) lo explican con la <b>difusión de responsabilidad</b> (“seguro otro ayudará”) y la <b>ignorancia pluralista</b> (si nadie reacciona, concluimos que no es grave).</p>
+  <div class="panel">
+    <h3>Prueba: ¿cuánta responsabilidad siente cada quien?</h3>
+    <label for="n">Personas presentes en la emergencia: <b id="nv">1</b></label>
+    <input type="range" id="n" min="1" max="12" value="1">
+    <div id="crowd" class="crowd" aria-hidden="true"></div>
+    <p id="resp" class="note"></p>
+  </div>
+  <p class="prose" style="margin-top:44px">Su modelo describe cinco pasos. Fallar en cualquiera impide la ayuda:</p>
+  <ol class="steps">
+    <li><span><b>Notar el hecho.</b> Con prisa o distracción, ni lo vemos.</span></li>
+    <li><span><b>Interpretarlo como emergencia.</b> Si los demás están tranquilos, dudamos.</span></li>
+    <li><span><b>Asumir responsabilidad.</b> Con más testigos, se reparte.</span></li>
+    <li><span><b>Saber cómo ayudar.</b> Hace falta alguna habilidad o idea de qué hacer.</span></li>
+    <li><span><b>Decidir actuar.</b> El miedo al ridículo o al riesgo puede frenarnos.</span></li>
+  </ol>
+  <aside><h3>Un matiz importante</h3><p>La historia de Kitty Genovese (1964), con 38 testigos pasivos, fue muy exagerada en su relato inicial (Manning, Levine y Collins, 2007). Y un metaanálisis (Fischer et al., 2011) halló que el efecto disminuye cuando el peligro es claro o los testigos pueden interactuar.</p></aside>
+</div></section>
+
+<section id="factores"><div class="wrap">
+  <h2>Qué influye en que ayudemos</h2>
+  <div class="cols">
+    <div style="--k:var(--sage)"><h3>De la situación</h3><ul><li>Número de testigos presentes.</li><li>Presión de tiempo o prisa.</li><li>Claridad de la emergencia.</li><li>Costo y riesgo de ayudar.</li><li>Entorno: en pueblos pequeños se ayuda en promedio más que en grandes ciudades.</li></ul></div>
+    <div style="--k:var(--lav)"><h3>De quien ayuda</h3><ul><li>Estado de ánimo positivo.</li><li>Empatía y toma de perspectiva.</li><li>Valores y normas internalizadas.</li><li>Formación o habilidades relevantes.</li><li>Rasgos como la amabilidad.</li></ul></div>
+    <div style="--k:var(--rose)"><h3>De quien recibe</h3><ul><li>Semejanza y pertenencia al propio grupo.</li><li>Atribución de causas: ayudamos más si pensamos que no es culpa de la persona (Weiner).</li><li>Cercanía.</li><li>Necesidad percibida como real.</li></ul></div>
+  </div>
+</div></section>
+
+<section id="fomentar"><div class="wrap">
+  <h2>Cómo fomentar la ayuda</h2>
+  <div class="list">
+    <p style="--k:var(--sage)"><b>Enseñar sobre el efecto espectador.</b> Quienes lo conocen tienen más probabilidades de resistirlo (Beaman et al., 1978).</p>
+    <p style="--k:var(--lav)"><b>Pedir ayuda de forma directa.</b> Señalar a una persona concreta (“tú, con la camiseta roja, llama al 911”) evita que la responsabilidad se diluya.</p>
+    <p style="--k:var(--rose)"><b>Dar buenos modelos.</b> Ver a otros ayudar aumenta la ayuda, sobre todo en niños y adolescentes.</p>
+    <p style="--k:var(--sun)"><b>Cultivar la empatía.</b> Practicar la toma de perspectiva y conocer historias concretas favorece la motivación altruista.</p>
+    <p style="--k:var(--sage)"><b>Crear normas de ayuda.</b> En escuelas, empresas y comunidades, hacer visible que ayudar es lo esperable refuerza la conducta.</p>
+  </div>
+</div></section>
+
+<section id="ayudar"><div class="wrap">
+  <h2>Dónde podemos ayudar</h2>
+  <span class="hand">elijan una y hagan algo esta semana</span>
+  <p class="prose">Conocer la teoría es el primer paso; el segundo es actuar. Estas organizaciones tienen páginas oficiales donde pueden donar o participar. Antes de dar dinero, confirmen siempre que la página sea la oficial.</p>
+
+  <h3 class="grp">Con presencia en Nicaragua</h3>
+  <div class="orgs">
+    <article class="org" style="--k:var(--sage)"><h3>Aldeas Infantiles SOS</h3><p>Cuida y protege a niñas, niños y jóvenes que han perdido el cuidado familiar o están en riesgo de perderlo, con programas en varios departamentos del país.</p><a class="go" href="https://www.aldeasinfantiles.org.co/donde-estamos/aldeas-en-el-mundo/americas/nicaragua" target="_blank" rel="noopener noreferrer">Ver su trabajo en Nicaragua</a></article>
+    <article class="org" style="--k:var(--yel)"><h3>UNICEF Nicaragua</h3><p>Trabaja en el país por los derechos de la niñez y la adolescencia. Su página Actúa explica cómo integrarse al voluntariado y participar en sus actividades.</p><a class="go" href="https://www.unicef.org/nicaragua/act%C3%BAa" target="_blank" rel="noopener noreferrer">Cómo participar</a></article>
+    <article class="org" style="--k:var(--lav)"><h3>GlobalGiving: proyectos en Nicaragua</h3><p>Plataforma que revisa a las organizaciones y reúne proyectos como microcréditos para mujeres o educación ambiental para niñez rural. Se puede donar desde cualquier país.</p><a class="go" href="https://www.globalgiving.org/locations/nicaragua/" target="_blank" rel="noopener noreferrer">Ver proyectos</a></article>
+  </div>
+
+  <h3 class="grp">Desde cualquier parte del mundo</h3>
+  <div class="orgs">
+    <article class="org" style="--k:var(--yel)"><h3>UNICEF</h3><p>Su ayuda llega a hogares, escuelas y hospitales de niñas y niños en casi todos los países del mundo.</p><a class="go" href="https://www.unicef.org/es/actua" target="_blank" rel="noopener noreferrer">Ayudar a UNICEF</a></article>
+    <article class="org" style="--k:var(--sage)"><h3>Médicos Sin Fronteras</h3><p>Lleva asistencia médica y humanitaria a personas afectadas por conflictos, epidemias y catástrofes en más de 70 países.</p><a class="go" href="https://www.msf.mx/" target="_blank" rel="noopener noreferrer">Conocer cómo ayudar</a></article>
+    <article class="org" style="--k:var(--lav)"><h3>ACNUR</h3><p>La agencia de la ONU para los refugiados. Su sitio tiene secciones para donar y para involucrarse.</p><a class="go" href="https://www.acnur.org/" target="_blank" rel="noopener noreferrer">Ir al sitio de ACNUR</a></article>
+  </div>
+
+  <h3 class="grp">Ayudar sin dinero también cuenta</h3>
+  <div class="zero">
+    <div style="--k:var(--sage)"><b>Tiempo.</b> Hagan voluntariado en su comunidad, colegio o universidad.</div>
+    <div style="--k:var(--yel)"><b>Voz.</b> Compartan campañas confiables en vez de rumores.</div>
+    <div style="--k:var(--lav)"><b>Gestos pequeños.</b> Ayudar a un vecino o a un compañero ya es conducta prosocial.</div>
+  </div>
+</div></section>
+
+<section id="quiz"><div class="wrap">
+  <h2>¿Cuánto se te quedó?</h2>
+  <span class="hand">sin presión</span>
+  <div class="panel">
+    <p id="qn" class="note" style="margin:0 0 6px"></p>
+    <h3 id="qq"></h3>
+    <div id="qo" class="opts"></div>
+    <p id="qf" class="prose" aria-live="polite"></p>
+    <button id="qnext" type="button" hidden>Siguiente</button>
+  </div>
+</div></section>
+
+<section id="referencias"><div class="wrap">
+  <h2>Referencias</h2>
+  <ol class="refs">
+    <li>Batson, C. D. (2011). <i>Altruism in humans</i>. Oxford University Press.</li>
+    <li>Beaman, A. L., Barnes, P. J., Klentz, B., y McQuirk, B. (1978). Increasing helping rates through information dissemination: Teaching pays. <i>Personality and Social Psychology Bulletin, 4</i>(3), 406–411.</li>
+    <li>Cialdini, R. B., Schaller, M., Houlihan, D., Arps, K., Fultz, J., y Beaman, A. L. (1987). Empathy-based helping: Is it selflessly or selfishly motivated? <i>Journal of Personality and Social Psychology, 52</i>(4), 749–758.</li>
+    <li>Darley, J. M., y Batson, C. D. (1973). “From Jerusalem to Jericho”: A study of situational and dispositional variables in helping behavior. <i>Journal of Personality and Social Psychology, 27</i>(1), 100–108.</li>
+    <li>Darley, J. M., y Latané, B. (1968). Bystander intervention in emergencies: Diffusion of responsibility. <i>Journal of Personality and Social Psychology, 8</i>(4), 377–383.</li>
+    <li>Fischer, P., et al. (2011). The bystander-effect: A meta-analytic review on bystander intervention in dangerous and non-dangerous emergencies. <i>Psychological Bulletin, 137</i>(4), 517–537.</li>
+    <li>Hamilton, W. D. (1964). The genetical evolution of social behaviour. <i>Journal of Theoretical Biology, 7</i>(1), 1–52.</li>
+    <li>Latané, B., y Darley, J. M. (1970). <i>The unresponsive bystander: Why doesn’t he help?</i> Appleton-Century-Crofts.</li>
+    <li>Manning, R., Levine, M., y Collins, A. (2007). The Kitty Genovese murder and the social psychology of helping. <i>American Psychologist, 62</i>(6), 555–562.</li>
+    <li>Trivers, R. L. (1971). The evolution of reciprocal altruism. <i>The Quarterly Review of Biology, 46</i>(1), 35–57.</li>
+  </ol>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div class="serif">Céfiro Manso</div>
+  <p>Trabajo de Psicología Social sobre altruismo y conductas prosociales.</p>
+  <!-- Agreguen aquí los nombres de las personas del grupo, por ejemplo: <p>Integrantes: ...</p> -->
+</div></footer>
+
+<script>
+var D={
+ a:{t:"Convulsiones simuladas (Darley y Latané, 1968)",
+    d:"Cada participante hablaba por intercomunicador con otros. Uno simulaba tener una convulsión. Se midió cuántos pedían ayuda antes de que terminara el episodio, según cuántos otros creían estar escuchando.",
+    r:[["Solo con la víctima",85],["Con 1 testigo más",62],["Con 4 testigos más",31]],
+    n:"Porcentaje que ayudó antes de que terminara la emergencia. Más testigos, menos ayuda."},
+ b:{t:"El buen samaritano (Darley y Batson, 1973)",
+    d:"Estudiantes de un seminario debían ir a otro edificio a dar una charla. En el camino pasaban junto a un hombre caído que necesitaba ayuda. Se varió cuánta prisa se les inducía a tener.",
+    r:[["Poca prisa",63],["Prisa media",45],["Mucha prisa",10]],
+    n:"Porcentaje que se detuvo a ayudar. La prisa pesó más que el tema de la charla."}
+};
+function show(k){
+  var o=D[k],h="";
+  document.getElementById("dt").textContent=o.t;
+  document.getElementById("dd").textContent=o.d;
+  document.getElementById("dn").textContent=o.n;
+  o.r.forEach(function(x){h+='<div class="row"><span>'+x[0]+'</span><div class="track"><div class="fill" style="width:0" data-w="'+x[1]+'">'+x[1]+'%</div></div></div>';});
+  document.getElementById("bars").innerHTML=h;
+  requestAnimationFrame(function(){requestAnimationFrame(function(){
+    document.querySelectorAll(".fill").forEach(function(f){f.style.width=f.dataset.w+"%";});
+  });});
+  document.querySelectorAll(".tabs button").forEach(function(b){b.setAttribute("aria-pressed",b.dataset.k===k?"true":"false");});
+}
+document.querySelectorAll(".tabs button").forEach(function(b){b.addEventListener("click",function(){show(b.dataset.k);});});
+show("a");
+function crowd(){
+  var n=+document.getElementById("n").value,h="";
+  for(var i=0;i<n;i++){h+='<svg class="'+(i===0?'me':'')+'" viewBox="0 0 30 50"><circle cx="15" cy="9" r="8"/><rect x="3" y="20" width="24" height="30" rx="10"/></svg>';}
+  document.getElementById("crowd").innerHTML=h;
+  document.getElementById("nv").textContent=n;
+  document.getElementById("resp").textContent=n===1
+    ?"Estás solo/a: toda la responsabilidad es tuya (100%)."
+    :"Si la responsabilidad se repartiera por igual, cada persona sentiría solo cerca de "+Math.round(100/n)+"% de ella. Es una ilustración del concepto, no un dato de un estudio.";
+}
+document.getElementById("n").addEventListener("input",crowd);
+crowd();
+var Q=[
+ {q:"Vas tarde a una charla y ves a alguien caído en el camino. Según Darley y Batson (1973), ¿qué pasa con quienes van con mucha prisa?",o:["La mayoría se detiene","Casi nadie se detiene (10%)","Todos llaman a emergencias"],a:1,e:"La prisa fue más determinante que el tema de la charla o la personalidad."},
+ {q:"Hay 20 personas y alguien se desmaya. ¿Qué aumenta más la probabilidad de ayuda?",o:["Gritar “¡que alguien ayude!”","Esperar a ver qué hacen los demás","Señalar a una persona y pedirle algo concreto"],a:2,e:"Señalar a alguien concreto rompe la difusión de responsabilidad."},
+ {q:"Para Batson, ¿qué motiva el altruismo genuino?",o:["La empatía hacia quien sufre","Evitar el castigo","Que nos devuelvan el favor"],a:0,e:"Es la hipótesis empatía-altruismo: la meta es el bienestar del otro."}
+],qi=0,sc=0;
+function qs(){
+  var nx=document.getElementById("qnext"),f=document.getElementById("qf");
+  f.textContent="";nx.hidden=true;
+  if(qi>=Q.length){
+    document.getElementById("qn").textContent="";
+    document.getElementById("qq").textContent="Resultado: "+sc+" de "+Q.length;
+    document.getElementById("qo").innerHTML="";
+    f.textContent=sc===Q.length?"Perfecto. Ya entiendes cómo funciona la conducta prosocial.":"Repasa las secciones de arriba y vuelve a intentarlo.";
+    nx.textContent="Reiniciar";nx.hidden=false;nx.onclick=function(){qi=0;sc=0;qs();};return;
+  }
+  var o=Q[qi],box=document.getElementById("qo");
+  document.getElementById("qn").textContent="Pregunta "+(qi+1)+" de "+Q.length;
+  document.getElementById("qq").textContent=o.q;
+  box.innerHTML="";
+  o.o.forEach(function(t,i){
+    var b=document.createElement("button");b.type="button";b.textContent=t;
+    b.onclick=function(){
+      var all=box.querySelectorAll("button");
+      all.forEach(function(x){x.disabled=true;});
+      all[o.a].classList.add("ok");
+      if(i===o.a){sc++;f.textContent="Correcto. "+o.e;}else{b.classList.add("no");f.textContent="No exactamente. "+o.e;}
+      nx.textContent=qi===Q.length-1?"Ver resultado":"Siguiente";nx.hidden=false;
+      nx.onclick=function(){qi++;qs();};
+    };
+    box.appendChild(b);
+  });
+}
+qs();
+</script>
+</body>
+</html>
